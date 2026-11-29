@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RepoForensics design preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="rf-preview">
+<div class="rf-wrap">
+
+  <div class="rf-eyebrow">RepoForensics</div>
+  <h1 class="rf-title">Mining Git history for <em>forgotten code</em></h1>
+  <p class="rf-sub">See why code exists, what was deleted, and where the risk lives. Every finding links back to the commit that proves it.</p>
+
+  <div class="rf-hero">
+    <h2>Find the code nobody remembers <em>writing</em></h2>
+    <p>Fossils, ownership drift and risky files, each traced to a commit.</p>
+    <div class="rf-chips">
+      <span class="rf-chip">Python</span><span class="rf-chip">SQLAlchemy</span>
+      <span class="rf-chip">Streamlit</span><span class="rf-chip">GitPython</span>
+    </div>
+  </div>
+
+  <div class="rf-stats">
+    <div class="rf-stat">
+      <div class="rf-stat-label">Commits</div><div class="rf-stat-value">22</div>
+      <div class="rf-stat-note">across 2 contributors</div>
+    </div>
+    <div class="rf-stat">
+      <div class="rf-stat-label">Fix commits</div><div class="rf-stat-value">2</div>
+    </div>
+    <div class="rf-stat">
+      <div class="rf-stat-label">Functions tracked</div><div class="rf-stat-value">31</div>
+    </div>
+    <div class="rf-stat">
+      <div class="rf-stat-label">Fossils</div><div class="rf-stat-value">1</div>
+      <div class="rf-stat-note">1 likely replaced</div>
+    </div>
+  </div>
+
+  <h3>Riskiest files</h3>
+
+  <div class="rf-risk">
+    <div class="rf-risk-top"><span class="rf-risk-file">analysis/ownership.py</span><span class="rf-badge rf-high">HIGH</span></div>
+    <div class="rf-bar"><div class="rf-bar-fill rf-fill-high" style="width:78%"></div></div>
+    <div class="rf-risk-detail">4 changes, 2 fixes, 1 contributor · score 78</div>
+  </div>
+  <div class="rf-risk">
+    <div class="rf-risk-top"><span class="rf-risk-file">dashboard/pages/1_Timeline.py</span><span class="rf-badge rf-med">MED</span></div>
+    <div class="rf-bar"><div class="rf-bar-fill rf-fill-med" style="width:42%"></div></div>
+    <div class="rf-risk-detail">2 changes, 1 fix · score 42</div>
+  </div>
+  <div class="rf-risk">
+    <div class="rf-risk-top"><span class="rf-risk-file">extractor/load_commits.py</span><span class="rf-badge rf-low">LOW</span></div>
+    <div class="rf-bar"><div class="rf-bar-fill rf-fill-low" style="width:28%"></div></div>
+    <div class="rf-risk-detail">2 changes, 0 fixes · score 28</div>
+  </div>
+
+  <h3>History</h3>
+
+  <div class="rf-timeline">
+    <div class="rf-event">
+      <div class="rf-dot rf-dot-created"></div>
+      <div class="rf-event-head"><span class="rf-event-kind">created</span><span class="rf-hash">c94063d</span><span class="rf-meta">Asha · 22 Nov 2026, 12:41</span></div>
+      <div class="rf-msg">add discount and greet</div>
+    </div>
+    <div class="rf-event">
+      <div class="rf-dot rf-dot-modified"></div>
+      <div class="rf-event-head"><span class="rf-event-kind">modified</span><span class="rf-hash">55dc6e5</span><span class="rf-meta">Ravi · 22 Nov 2026, 12:42</span></div>
+      <div class="rf-msg">fix discount bug</div>
+    </div>
+    <div class="rf-event">
+      <div class="rf-dot rf-dot-deleted"></div>
+      <div class="rf-event-head"><span class="rf-event-kind">deleted</span><span class="rf-hash">8017575</span><span class="rf-meta">Asha · 22 Nov 2026, 12:45</span></div>
+      <div class="rf-msg">remove greet</div>
+    </div>
+  </div>
+
+  <div class="rf-callout rf-tone-gold"><b>CODE FOSSIL FOUND</b>greet, deleted in commit 8017575 (likely replaced by the restored copy)</div>
+  <div class="rf-callout rf-tone-violet"><b>OWNERSHIP DRIFT</b>analysis/tracker.py started with Anushka, now maintained by CodeRabbit</div>
+
+</div>
+</body>
+</html>
